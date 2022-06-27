@@ -1,5 +1,6 @@
 **ExampleTableGateway.php**
-`<?php
+```
+<?php
 
 declare(strict_types=1);
 
@@ -64,9 +65,10 @@ final class UsersTableGateway extends TableGateway
         $this->resultSetPrototype = $resultSetPrototype;
     }
 }
-`
+```
 **UsersFactory.php** (this is the factory class for the model,  which is the resultSet prototype)
-`<?php
+```
+<?php
 
 declare(strict_types=1);
 
@@ -105,9 +107,10 @@ final class UsersFactory implements FactoryInterface
         );
     }
 }
-`
+```
 ** ExampleGatewayListener.php**
-`<?php
+```
+<?php
 
 declare(strict_types=1);
 
@@ -138,4 +141,4 @@ final class UserInterfaceCreationListener extends AbstractListenerAggregate
         // $resultSet = $event->getParam('result_set');
     }
 }
-`
+```
